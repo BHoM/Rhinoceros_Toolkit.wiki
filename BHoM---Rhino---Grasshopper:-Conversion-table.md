@@ -32,6 +32,6 @@ BH.oM.Geometry.PolySurface | Rhino.Geometry.Brep | Rhino.Geometry.Brep | False
 BH.oM.Geometry.Extrusion | Rhino.Geometry.Extrusion | Rhino.Geometry.Extrusion | False
 BH.oM.Geometry.Mesh | Rhino.Geometry.Mesh | Rhino.Geometry.Mesh | True
 BH.oM.Geometry.Face | Rhino.Geometry.MeshFace | Rhino.Geometry.MeshFace | True
-BH.oM.Geometry.CompositeGeometry | System.Collections.Generic.List`1[System.Object]<br/>System.Collections.Generic.List`1[Rhino.Geometry.GeometryBase] | System.Collections.Generic.List`1[System.Object] | False
+BH.oM.Geometry.CompositeGeometry | List1[System.Object]<br/>List[Rhino.Geometry.GeometryBase] | List[System.Object] | False
 BH.oM.Geometry.ICurve | Rhino.Geometry.ArcCurve<br/>Rhino.Geometry.NurbsCurve<br/>Rhino.Geometry.Curve<br/>Rhino.Geometry.PolyCurve | `No Convert method found` | False
 BH.oM.Geometry.ISurface | Rhino.Geometry.Surface | `No Convert method found` | False
