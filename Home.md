@@ -1,1 +1,1 @@
-https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki
+https://github.com/BHoM/documentation/wiki
