@@ -27,7 +27,7 @@ BH.oM.Geometry.NurbCurve | Rhino.Geometry.NurbsCurve | Rhino.Geometry.NurbsCurve
 BH.oM.Geometry.PolyCurve | Rhino.Geometry.PolyCurve | Rhino.Geometry.PolyCurve | True
 BH.oM.Geometry.Polyline | Rhino.Geometry.PolylineCurve<br/>Rhino.Geometry.Polyline | Rhino.Geometry.PolylineCurve | True
 BH.oM.Geometry.BoundingBox | Rhino.Geometry.BoundingBox<br/>Rhino.Geometry.Box | Rhino.Geometry.BoundingBox | True
-BH.oM.Geometry.NurbSurface | Rhino.Geometry.NurbsSurface | Rhino.Geometry.NurbsSurface | True
+BH.oM.Geometry.NurbSurface | Rhino.Geometry.NurbsSurface | Rhino.Geometry.NurbsSurface _N.B. [The `Domain` information is overridden in the conversion process](https://github.com/BHoM/Grasshopper_Toolkit/pull/387#issuecomment-510104791)_ | True
 BH.oM.Geometry.PolySurface | Rhino.Geometry.Brep | Rhino.Geometry.Brep | False
 BH.oM.Geometry.Extrusion | Rhino.Geometry.Extrusion | Rhino.Geometry.Extrusion | False
 BH.oM.Geometry.Mesh | Rhino.Geometry.Mesh | Rhino.Geometry.Mesh | True
