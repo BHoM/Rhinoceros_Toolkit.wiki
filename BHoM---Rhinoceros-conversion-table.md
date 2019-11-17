@@ -4,9 +4,12 @@ When a BHoM geometry `IGeometry` is exposed into any Rhinoceros-based environmen
 
 `IsRhinoEquivalent` defines a set of exceptions where, even if a suitable method is found, the object maintains its BHoM representation.
 
-- When the source is a BHoM type, the object is translated into its `PreferredType` type. 
+- When the source is a BHoM type, the object is translated into its _PreferredConversion_ type. 
 
 - Viceversa, each of the Rhinoceros type in a row is converted in the unique correspondent BHoM value.
+
+Depending on whether trimmed or not, `BH.oM.Geometry.NurbsSurface` is converted either to `Rhino.Geometry.Brep` or `Rhino.Geometry.NurbsSurface`.
+
 
 
 Below is a breakdown of the relationship at the time of the writing :
@@ -23,11 +26,11 @@ BH.oM.Geometry.Arc | Rhino.Geometry.Arc | Rhino.Geometry.Arc | True
 BH.oM.Geometry.Circle | Rhino.Geometry.Circle | Rhino.Geometry.Circle | True
 BH.oM.Geometry.Ellipse | Rhino.Geometry.Ellipse | Rhino.Geometry.Ellipse | True
 BH.oM.Geometry.Line | Rhino.Geometry.Line<br/>Rhino.Geometry.LineCurve | Rhino.Geometry.Line | True
-BH.oM.Geometry.NurbCurve | Rhino.Geometry.NurbsCurve | Rhino.Geometry.NurbsCurve | True
+BH.oM.Geometry.NurbsCurve | Rhino.Geometry.NurbsCurve | Rhino.Geometry.NurbsCurve | True
 BH.oM.Geometry.PolyCurve | Rhino.Geometry.PolyCurve | Rhino.Geometry.PolyCurve | True
 BH.oM.Geometry.Polyline | Rhino.Geometry.PolylineCurve<br/>Rhino.Geometry.Polyline | Rhino.Geometry.PolylineCurve | True
 BH.oM.Geometry.BoundingBox | Rhino.Geometry.BoundingBox<br/>Rhino.Geometry.Box | Rhino.Geometry.BoundingBox | True
-BH.oM.Geometry.NurbSurface | Rhino.Geometry.NurbsSurface | Rhino.Geometry.NurbsSurface | True
+BH.oM.Geometry.NurbsSurface | Rhino.Geometry.NurbsSurface<br/>Rhino.Geometry.Brep | Rhino.Geometry.NurbsSurface<br/>Rhino.Geometry.Brep | True
 BH.oM.Geometry.PolySurface | Rhino.Geometry.Brep | Rhino.Geometry.Brep | False
 BH.oM.Geometry.Extrusion | Rhino.Geometry.Extrusion | Rhino.Geometry.Extrusion | False
 BH.oM.Geometry.Mesh | Rhino.Geometry.Mesh | Rhino.Geometry.Mesh | True
